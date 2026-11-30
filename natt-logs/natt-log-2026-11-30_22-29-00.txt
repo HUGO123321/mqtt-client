@@ -1,3 +1,0 @@
-[22:29:00][NATTCore][INFO] Entering to the server host mode ...
-[22:29:00][MessageBuffer][INFO] Message buffer created for module with name: mqtt-broker
-[22:29:01][MQTTBroker][INFO] (mqtt-broker) MQTT broker is running on port: 9999
